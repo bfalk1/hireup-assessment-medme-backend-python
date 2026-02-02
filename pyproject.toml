@@ -1,0 +1,23 @@
+[project]
+name = "medme-backend-assessment"
+version = "1.0.0"
+description = "MedMe Health Technical Assessment: Appointment Scheduling with Conflict Detection"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+
+[tool.coverage.run]
+source = ["src"]
+omit = ["tests/*"]
+
+[tool.black]
+line-length = 100
+target-version = ["py312"]
+
+[tool.isort]
+profile = "black"
+line_length = 100
